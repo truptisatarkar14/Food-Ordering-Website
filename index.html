@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Foodie Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🍴 Foodie Hub</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h2>Delicious Food, Delivered Fast</h2>
+    <p>Fresh • Tasty • Affordable</p>
+    <button onclick="orderNow()">Order Now</button>
+    <p id="selectedFood"></p>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+  <div class="about-container">
+    <img src="foodie.avif" alt="About Foodie Hub">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        Foodie Hub is a modern food ordering platform dedicated to delivering fresh,
+        hygienic, and delicious meals. We focus on quality ingredients, great taste,
+        and quick service to make every meal enjoyable and affordable.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="menu">
+  <h2>Our Menu</h2>
+
+  <div class="menu-items">
+
+    <!-- Existing items -->
+    <div class="card" onclick="selectFood('Pizza')">
+      <img src="pizza.webp">
+      <h3>Pizza</h3>
+      <p>Cheesy & Hot</p>
+      <span>₹299</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Burger')">
+      <img src="burger.webp">
+      <h3>Burger</h3>
+      <p>Juicy & Crispy</p>
+      <span>₹149</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Pasta')">
+      <img src="pasta.webp">
+      <h3>Pasta</h3>
+      <p>Creamy Italian</p>
+      <span>₹199</span>
+    </div>
+
+    <div class="card" onclick="selectFood('French Fries')">
+      <img src="fries.jpg">
+      <h3>French Fries</h3>
+      <p>Crispy & Salty</p>
+      <span>₹99</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Noodles')">
+      <img src="noodles.jpg">
+      <h3>Noodles</h3>
+      <p>Spicy & Tasty</p>
+      <span>₹179</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Sandwich')">
+      <img src="sandwhich.jpg">
+      <h3>Sandwich</h3>
+      <p>Healthy & Fresh</p>
+      <span>₹129</span>
+    </div>
+
+    <!-- New 4 items -->
+    <div class="card" onclick="selectFood('Biryani')">
+      <img src="biryani.jpg">
+      <h3>Biryani</h3>
+      <p>Rich & Spicy</p>
+      <span>₹249</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Momos')">
+      <img src="momos.jpg">
+      <h3>Momos</h3>
+      <p>Steamed & Tasty</p>
+      <span>₹139</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Paneer Tikka')">
+      <img src="paneer.jpg">
+      <h3>Paneer Tikka</h3>
+      <p>Grilled & Smoky</p>
+      <span>₹219</span>
+    </div>
+
+    <div class="card" onclick="selectFood('Ice Cream')">
+      <img src="icecream.jpg">
+      <h3>Ice Cream</h3>
+      <p>Sweet & Chilled</p>
+      <span>₹99</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Your Email">
+  <button onclick="submitForm()">Submit</button>
+  <p id="message"></p>
+</section>
+
+<footer>
+  <p>© 2025 Foodie Hub | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
